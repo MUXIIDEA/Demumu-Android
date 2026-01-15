@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">活着吗</string>
+    <string name="welcome_title">活着吗</string>
+    <string name="welcome_slogan">你的每日安好，有人牵挂</string>
+    <string name="welcome_description">每日签到，若连续2天未签，将自动通知您的紧急联系人。</string>
+    <string name="start_setup">开始设置</string>
+    <string name="your_name">你的姓名</string>
+    <string name="emergency_contact_email">紧急联系人邮箱</string>
+    <string name="add">添加</string>
+    <string name="complete_setup">完成设置并开始使用</string>
+    <string name="check_in">签到</string>
+    <string name="checked_in_today">今日已签到</string>
+    <string name="click_to_check_in">点击签到</string>
+    <string name="last_check_in_date">最后签到日期：%1$s</string>
+    <string name="consecutive_days">连续签到：%1$d天</string>
+    <string name="settings">设置</string>
+    <string name="emergency_contacts">紧急联系人</string>
+    <string name="test_alert">告警测试</string>
+    <string name="alert_sent">由于您连续2日未签到，已按约定向您的紧急联系人发送了提醒邮件</string>
+    <string name="invalid_email">邮箱格式不正确</string>
+    <string name="name_required">请输入姓名</string>
+    <string name="email_required">请至少添加一个紧急联系人邮箱</string>
+    <string name="check_in_success">签到成功</string>
+    <string name="contact_us">联系我们</string>
+    <string name="privacy_policy">隐私政策</string>
+    <string name="user_agreement">用户协议</string>
+    <string name="alive">活着</string>
+    <string name="not_confirmed_days">%1$d日未确认，系统将在次日邮件通知你的紧急联系人。</string>
+</resources>
